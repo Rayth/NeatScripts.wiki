@@ -1,0 +1,1 @@
+NOTE: All scripts were working at time of publication. If there are any issues, simply inform me and I will take a look. 
