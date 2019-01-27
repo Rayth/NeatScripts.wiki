@@ -4,7 +4,7 @@
 
 Use the link above to get the Script.
 
-##
+## SETTING
 At the top of the script there are various settings as defined here:
 * VALLEY_COORDS - This is the location of the valley you want to farm. Ideally this will be 1 mile away from the FARMING CITY.
 * WAVES - This is the number of waves you want to send. The script times the waves so they are evenly spaced. You must have this number of available heroes in the farming city as well.
